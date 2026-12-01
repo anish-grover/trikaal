@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@source "../app";
+@source "../components";
+@source "../lib";
+
+/* Design tokens. Light is the default; [data-theme="dark"] swaps the palette.
+   One accent colour; green/red are reserved for price direction. */
+:root {
+  --bg: #ffffff;
+  --bg-subtle: #f7f8fa;
+  --bg-hover: #f2f4f7;
+  --bg-active: #eef2fb;
+  --border: #e6e8eb;
+  --border-strong: #d3d8de;
+  --text: #1b1f24;
+  --text-2: #5c6675;
+  --text-3: #8b94a1;
+  --up: #0a8f52;
+  --up-weak: #e7f6ee;
+  --down: #d9363e;
+  --down-weak: #fdecec;
+  --accent: #2457c5;
+  --accent-weak: #eaf0fb;
+  --warn: #a96500;
+  --warn-weak: #fff5e0;
+  --brand: #e8590c;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #111317;
+  --bg-subtle: #16191e;
+  --bg-hover: #1d2127;
+  --bg-active: #1b2436;
+  --border: #262b32;
+  --border-strong: #333a43;
+  --text: #e4e7eb;
+  --text-2: #a0a9b6;
+  --text-3: #6c7582;
+  --up: #2bb673;
+  --up-weak: #14291f;
+  --down: #ef5b5b;
+  --down-weak: #2e1719;
+  --accent: #5b8def;
+  --accent-weak: #1a2438;
+  --warn: #e0a33a;
+  --warn-weak: #2b2214;
+  color-scheme: dark;
+}
+
+@theme {
+  --color-bg: var(--bg);
+  --color-subtle: var(--bg-subtle);
+  --color-hover: var(--bg-hover);
+  --color-active: var(--bg-active);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-ink-3: var(--text-3);
+  --color-up: var(--up);
+  --color-up-weak: var(--up-weak);
+  --color-down: var(--down);
+  --color-down-weak: var(--down-weak);
+  --color-accent: var(--accent);
+  --color-accent-weak: var(--accent-weak);
+  --color-warn: var(--warn);
+  --color-warn-weak: var(--warn-weak);
+  --color-brand: var(--brand);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-mono-face), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html,
+body {
+  background: var(--bg-subtle);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* price tick flash, as on broker terminals */
+@keyframes flash-up {
+  from { background-color: var(--up-weak); }
+  to { background-color: transparent; }
+}
+@keyframes flash-down {
+  from { background-color: var(--down-weak); }
+  to { background-color: transparent; }
+}
+.flash-up { animation: flash-up 900ms ease-out; }
+.flash-down { animation: flash-down 900ms ease-out; }
+
+@keyframes row-in {
+  from { background-color: var(--accent-weak); }
+  to { background-color: transparent; }
+}
+.row-in { animation: row-in 1600ms ease-out; }
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-hover) 0, var(--bg-subtle) 40%, var(--bg-hover) 80%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 4px;
+}
+
+.zebra > tr:nth-child(even) { background: var(--bg-subtle); }

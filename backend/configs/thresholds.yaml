@@ -1,0 +1,21 @@
+# Default presets = the brief's thresholds (PRD F15).
+quality:
+  min_roe: 0.15
+  min_roce: 0.15
+  max_de: 1.0            # skipped for banks / NBFCs
+  min_icr: 3.0
+  min_cfo_pat: 0.7
+  max_pledge: 0.10
+  min_promoter: 0.30
+  min_quality_pct: 0.60  # sector-relative composite percentile
+volume:
+  min_rvol: 1.5
+  min_deliv_z: 0.0
+triple_barrier:
+  "5m":  {H: 12, k: 1.5}
+  "15m": {H: 12, k: 1.5}
+  "1h":  {H: 8,  k: 1.5}
+  "1d":  {H: 10, k: 2.0}
+alerts:
+  cooldown_bars: 6
+  min_p: 0.0

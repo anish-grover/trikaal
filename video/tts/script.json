@@ -1,0 +1,46 @@
+{
+  "voice": { "blend": [["af_heart", 0.7], ["af_bella", 0.3]], "lang": "a" },
+  "scenes": [
+    { "id": "hook", "min": 9.5, "lines": [
+      { "t": "It's nine fifteen. The bell rings… and five hundred stocks start moving at once.", "speed": 0.94 },
+      { "t": "Four timeframes each. That's two thousand charts, changing every five minutes.", "speed": 0.97 },
+      { "t": "So… which signal do you actually trust?", "speed": 0.9, "pause": 0.6 }
+    ]},
+    { "id": "problem", "min": 9, "lines": [
+      { "t": "Your broker app shows you the chart. A screener shows you the ratios.", "speed": 0.98 },
+      { "t": "But nobody tells you which of today's crossovers have actually worked before. Or why.", "speed": 0.95 }
+    ]},
+    { "id": "brand", "min": 5.5, "lines": [
+      { "t": "Meet [Trikaal](/tɹɪkˈɑːl/).", "speed": 0.88, "lead": 1.4 }
+    ]},
+    { "id": "hero", "min": 8, "lines": [
+      { "t": "It watches the whole Nifty five hundred, live. Every tick, every candle, all day long.", "speed": 0.96 }
+    ]},
+    { "id": "flow", "min": 15, "lines": [
+      { "t": "First, what to buy. Seven fundamental checks, like return on equity, debt, cash flow and promoter pledges, narrow the field to genuinely strong companies.", "speed": 1.0 },
+      { "t": "Then, when to buy. Moving-average crossovers on four timeframes, confirmed by real volume.", "speed": 0.98 },
+      { "t": "And finally, a model that ranks every signal by how likely it is to hit its target before its stop.", "speed": 0.98 }
+    ]},
+    { "id": "stock", "min": 8, "lines": [
+      { "t": "Open any stock, and it's all on one page. The trend, the fundamentals, and the latest signal.", "speed": 0.97 }
+    ]},
+    { "id": "drawer", "min": 10, "lines": [
+      { "t": "Tap view explanation, and [Trikaal](/tɹɪkˈɑːl/) tells you why, in plain language, citing the exact filing it used.", "speed": 0.97 },
+      { "t": "Every number is computed. Nothing is made up.", "speed": 0.92 }
+    ]},
+    { "id": "pit", "min": 10, "lines": [
+      { "t": "And it never peeks. A quarterly result only counts from the minute it was published.", "speed": 0.96 },
+      { "t": "We rebuilt a thousand random moments from scratch to prove it. Zero mismatches.", "speed": 0.95 }
+    ]},
+    { "id": "research", "min": 8, "lines": [
+      { "t": "We wrote down what winning means before we tested anything. And when the model doesn't win, the page says so.", "speed": 0.97 }
+    ]},
+    { "id": "speed", "min": 6, "lines": [
+      { "t": "All of it, for five hundred stocks, in about thirty milliseconds after every candle closes.", "speed": 0.97 }
+    ]},
+    { "id": "outro", "min": 9, "lines": [
+      { "t": "Know what to buy. Know when. And know why.", "speed": 0.9 },
+      { "t": "[Trikaal](/tɹɪkˈɑːl/).", "speed": 0.88, "pause": 0.8 }
+    ]}
+  ]
+}

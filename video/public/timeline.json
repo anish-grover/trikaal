@@ -1,0 +1,197 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0,
+   "dur": 14.645,
+   "lines": [
+    {
+     "file": "audio/vo/hook_0.wav",
+     "start": 0.35,
+     "dur": 4.801,
+     "text": "It's nine fifteen. The bell rings… and five hundred stocks start moving at once."
+    },
+    {
+     "file": "audio/vo/hook_1.wav",
+     "start": 5.601,
+     "dur": 4.852,
+     "text": "Four timeframes each. That's two thousand charts, changing every five minutes."
+    },
+    {
+     "file": "audio/vo/hook_2.wav",
+     "start": 10.903,
+     "dur": 2.442,
+     "text": "So… which signal do you actually trust?"
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "start": 14.645,
+   "dur": 10.453,
+   "lines": [
+    {
+     "file": "audio/vo/problem_0.wav",
+     "start": 0.35,
+     "dur": 3.976,
+     "text": "Your broker app shows you the chart. A screener shows you the ratios."
+    },
+    {
+     "file": "audio/vo/problem_1.wav",
+     "start": 4.776,
+     "dur": 4.978,
+     "text": "But nobody tells you which of today's crossovers have actually worked before. Or why."
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "start": 25.098,
+   "dur": 5.5,
+   "lines": [
+    {
+     "file": "audio/vo/brand_0.wav",
+     "start": 1.4,
+     "dur": 1.156,
+     "text": "Meet Trikaal."
+    }
+   ]
+  },
+  {
+   "id": "hero",
+   "start": 30.598,
+   "dur": 8,
+   "lines": [
+    {
+     "file": "audio/vo/hero_0.wav",
+     "start": 0.35,
+     "dur": 5.388,
+     "text": "It watches the whole Nifty five hundred, live. Every tick, every candle, all day long."
+    }
+   ]
+  },
+  {
+   "id": "flow",
+   "start": 38.598,
+   "dur": 23.642,
+   "lines": [
+    {
+     "file": "audio/vo/flow_0.wav",
+     "start": 0.35,
+     "dur": 9.881,
+     "text": "First, what to buy. Seven fundamental checks, like return on equity, debt, cash flow and promoter pledges, narrow the field to genuinely strong companies."
+    },
+    {
+     "file": "audio/vo/flow_1.wav",
+     "start": 10.681,
+     "dur": 5.989,
+     "text": "Then, when to buy. Moving-average crossovers on four timeframes, confirmed by real volume."
+    },
+    {
+     "file": "audio/vo/flow_2.wav",
+     "start": 17.121,
+     "dur": 5.822,
+     "text": "And finally, a model that ranks every signal by how likely it is to hit its target before its stop."
+    }
+   ]
+  },
+  {
+   "id": "stock",
+   "start": 62.24,
+   "dur": 8,
+   "lines": [
+    {
+     "file": "audio/vo/stock_0.wav",
+     "start": 0.35,
+     "dur": 5.863,
+     "text": "Open any stock, and it's all on one page. The trend, the fundamentals, and the latest signal."
+    }
+   ]
+  },
+  {
+   "id": "drawer",
+   "start": 70.24,
+   "dur": 11.054,
+   "lines": [
+    {
+     "file": "audio/vo/drawer_0.wav",
+     "start": 0.35,
+     "dur": 6.52,
+     "text": "Tap view explanation, and Trikaal tells you why, in plain language, citing the exact filing it used."
+    },
+    {
+     "file": "audio/vo/drawer_1.wav",
+     "start": 7.32,
+     "dur": 3.035,
+     "text": "Every number is computed. Nothing is made up."
+    }
+   ]
+  },
+  {
+   "id": "pit",
+   "start": 81.294,
+   "dur": 11.254,
+   "lines": [
+    {
+     "file": "audio/vo/pit_0.wav",
+     "start": 0.35,
+     "dur": 4.73,
+     "text": "And it never peeks. A quarterly result only counts from the minute it was published."
+    },
+    {
+     "file": "audio/vo/pit_1.wav",
+     "start": 5.53,
+     "dur": 5.025,
+     "text": "We rebuilt a thousand random moments from scratch to prove it. Zero mismatches."
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "start": 92.548,
+   "dur": 8,
+   "lines": [
+    {
+     "file": "audio/vo/research_0.wav",
+     "start": 0.35,
+     "dur": 6.138,
+     "text": "We wrote down what winning means before we tested anything. And when the model doesn't win, the page says so."
+    }
+   ]
+  },
+  {
+   "id": "speed",
+   "start": 100.548,
+   "dur": 6.672,
+   "lines": [
+    {
+     "file": "audio/vo/speed_0.wav",
+     "start": 0.35,
+     "dur": 5.622,
+     "text": "All of it, for five hundred stocks, in about thirty milliseconds after every candle closes."
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 107.22,
+   "dur": 11.0,
+   "lines": [
+    {
+     "file": "audio/vo/outro_0.wav",
+     "start": 0.35,
+     "dur": 2.383,
+     "text": "Know what to buy. Know when. And know why."
+    },
+    {
+     "file": "audio/vo/outro_1.wav",
+     "start": 3.183,
+     "dur": 0.855,
+     "text": "Trikaal."
+    }
+   ]
+  }
+ ],
+ "total": 118.22
+}

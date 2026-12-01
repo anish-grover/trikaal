@@ -1,0 +1,25 @@
+# Indian equity transaction-cost model (TRD 8.3). Rates are a versioned config:
+# check against current NSE / SEBI schedules before publishing results.
+version: costs-2026.11
+delivery:            # CNC / delivery, per side unless noted
+  brokerage_flat_inr: 0.0      # discount-broker delivery brokerage
+  stt_buy: 0.001               # 0.1% on buy
+  stt_sell: 0.001              # 0.1% on sell
+  exchange_txn: 0.0000297      # NSE transaction charge
+  sebi_fee: 0.000001           # INR 10 per crore
+  stamp_buy: 0.00015           # 0.015% on buy
+  gst_rate: 0.18               # on brokerage + exchange + SEBI
+intraday:
+  brokerage_pct: 0.0003
+  brokerage_cap_inr: 20.0
+  stt_sell: 0.00025
+  exchange_txn: 0.0000297
+  sebi_fee: 0.000001
+  stamp_buy: 0.00003
+  gst_rate: 0.18
+slippage:
+  half_spread_bps: 4.0         # half bid-ask spread
+  impact_coef: 0.1             # square-root impact: coef * sigma * sqrt(order / ADV)
+  aum_inr: 50000000            # notional book used for the impact term (5 crore)
+capacity:
+  min_adv_inr: 20000000        # exclude names with < 2 crore average daily turnover

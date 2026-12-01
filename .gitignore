@@ -1,0 +1,15 @@
+*.pyc
+*.tsbuildinfo
+.DS_Store
+.claude/
+.venv/
+__pycache__/
+backend/artifacts/
+backend/lake/
+node_modules/
+video/out/
+video/public/audio/score.wav
+video/tts/.venv/
+web/.env.local
+web/.next/
+web/AGENTS.md
